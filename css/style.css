@@ -1,0 +1,75 @@
+
+
+main,
+footer {
+  display: flex;
+}
+header {
+  background-color: #0C223F ; 
+  color: white; 
+  display:flex
+  
+  
+
+
+}
+.logo img { 
+    height :80px;
+    width: auto;
+    
+
+}
+
+.sidebar{
+    background-color: yellow;
+    box-sizing: border-box;
+}
+
+.content {
+    background-color:  turquoise;
+}
+
+.img {
+    width: 80%;       
+    max-width: 600px; 
+    height: auto;     
+    display: block;
+    margin: 20px auto; 
+}
+
+
+
+#about + p {
+    background-color: black;
+    color: white; 
+    padding: 15px;
+}
+
+
+#services + p {
+    background-color: #7CFC00; 
+    color: black; 
+    padding: 15px;
+    
+}
+
+
+#contact + ul li a,
+#contact + ul + ul li a,
+#contact + ul + ul + ul li a {
+    color: red;
+}
+
+
+footer div:nth-child(1) {
+    background-color: rgb(121, 56, 67);
+}
+
+footer div:nth-child(2) {
+    background-color: rgb(54, 54, 54);
+}
+
+
+footer div:nth-child(3) {
+    background-color: lightgray;
+}
